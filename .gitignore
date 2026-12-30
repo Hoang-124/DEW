@@ -1,0 +1,34 @@
+# Personal AI agent skills & workspace rules (never push to capstone team repo)
+.agents/
+AGENTS.md
+
+# Secrets & environment variables
+.env
+.env.local
+.env.*.local
+
+# Node / React / Vite / React Native Expo
+node_modules/
+dist/
+build/
+.vite/
+.expo/
+.expo-shared/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Python / FastAPI AI service
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+ai/data/vector_store/
+
+# Office temporary lock files & OS junk
+~$*.docx
+~$*.xlsx
+~$*.pptx
+.DS_Store
+Thumbs.db
